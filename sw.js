@@ -1,4 +1,4 @@
-const APP_CACHE = 'serendib-catalog-v8';
+const APP_CACHE = 'serendib-catalog-v9';
 const IMAGE_CACHE = 'serendib-images-v1';
 const ASSETS = [
   'index.html', 'manifest.json',
