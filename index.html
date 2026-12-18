@@ -162,6 +162,16 @@
     background:var(--paper-raised); color:var(--ink);
   }
   .stock-input:focus{ outline:none; border-color:var(--gold); }
+  .stock-stepper{ display:flex; align-items:center; gap:6px; flex-shrink:0; }
+  .stock-step{
+    width:40px; height:40px; border-radius:10px; border:1px solid var(--hairline);
+    background:var(--paper-raised); color:var(--ink); font-size:1.3rem; line-height:1;
+    cursor:pointer; touch-action:manipulation; padding:0;
+  }
+  .stock-step:active{ background:var(--gold); color:#fff; }
+  .stock-step:disabled{ opacity:0.4; cursor:not-allowed; }
+  .stock-stepper .stock-input{ width:56px; -moz-appearance:textfield; }
+  .stock-stepper .stock-input::-webkit-outer-spin-button, .stock-stepper .stock-input::-webkit-inner-spin-button{ -webkit-appearance:none; margin:0; }
   .stock-note{
     font-size:0.66rem; color:var(--ink-soft); margin-top:2px;
   }
@@ -388,6 +398,9 @@
   .confirm-btn.cancel{ background:none; border:1px solid var(--hairline); color:var(--ink-soft); }
   .confirm-btn.ok{ background:var(--pink-ink); border:none; color:#fff; font-weight:700; }
 
+  .clr-banner{ display:flex; align-items:center; justify-content:space-between; gap:10px; margin:6px 0 10px; padding:10px 12px; border-radius:12px; background:#e8f4ec; border:1px solid #9fd0ae; color:#1b5e32; }
+  .clr-banner b{ display:block; font-size:.9rem; } .clr-banner span{ font-size:.78rem; }
+  .clr-banner button{ border:1px solid #1b5e32; background:none; color:#1b5e32; border-radius:8px; padding:6px 12px; font:inherit; font-size:.78rem; cursor:pointer; }
   /* ---------- Home: category grid ---------- */
   main{ padding:16px; max-width:640px; margin:0 auto; }
 
@@ -2251,6 +2264,732 @@
     "listedPrice": 28.0,
     "image": "images/product-113.png",
     "staffPrice": 21.0
+  },
+  {
+    "itemNo": 114,
+    "category": "Clearance Sale",
+    "name": "Mabroc Premium Ceylon Collection",
+    "itemCode": "D2045044",
+    "listedPrice": 16.0,
+    "staffPrice": 16.0,
+    "specialPrice": 16.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · A Touch of Ceylon"
+  },
+  {
+    "itemNo": 115,
+    "category": "Clearance Sale",
+    "name": "JAF Tea Single Estate Collection",
+    "itemCode": "D2045045",
+    "listedPrice": 9.0,
+    "staffPrice": 9.0,
+    "specialPrice": 9.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · A Touch of Ceylon"
+  },
+  {
+    "itemNo": 116,
+    "category": "Clearance Sale",
+    "name": "Basilur Present Ceylon - 100g Loose Tea",
+    "itemCode": "D2045053",
+    "listedPrice": 9.0,
+    "staffPrice": 9.0,
+    "specialPrice": 9.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · A Touch of Ceylon"
+  },
+  {
+    "itemNo": 117,
+    "category": "Clearance Sale",
+    "name": "Basilur 'Island of Tea' Metal Tin Caddy 60g",
+    "itemCode": "D2045054",
+    "listedPrice": 6.0,
+    "staffPrice": 6.0,
+    "specialPrice": 6.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · A Touch of Ceylon"
+  },
+  {
+    "itemNo": 118,
+    "category": "Clearance Sale",
+    "name": "Dilmah / T-4 Mini T Luxury Presenter",
+    "itemCode": "D2045056",
+    "listedPrice": 26.0,
+    "staffPrice": 26.0,
+    "specialPrice": 26.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · A Touch of Ceylon"
+  },
+  {
+    "itemNo": 119,
+    "category": "Clearance Sale",
+    "name": "T-GO Gift Set (cold Brew)",
+    "itemCode": "D2045057",
+    "listedPrice": 10.0,
+    "staffPrice": 10.0,
+    "specialPrice": 10.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · A Touch of Ceylon"
+  },
+  {
+    "itemNo": 120,
+    "category": "Clearance Sale",
+    "name": "Elephant Art Work",
+    "itemCode": "D2045058",
+    "listedPrice": 12.0,
+    "staffPrice": 12.0,
+    "specialPrice": 12.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · A Touch of Ceylon"
+  },
+  {
+    "itemNo": 121,
+    "category": "Clearance Sale",
+    "name": "Elephant Mom & Baby Elephants",
+    "itemCode": "D2045059",
+    "listedPrice": 12.0,
+    "staffPrice": 12.0,
+    "specialPrice": 12.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · A Touch of Ceylon"
+  },
+  {
+    "itemNo": 122,
+    "category": "Clearance Sale",
+    "name": "Revlon CS Limitless Matte Manifest",
+    "itemCode": "D2050047",
+    "listedPrice": 8.0,
+    "staffPrice": 8.0,
+    "specialPrice": 8.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Cosmetics, Skincare & Wellness"
+  },
+  {
+    "itemNo": 123,
+    "category": "Clearance Sale",
+    "name": "Revlon Eyeshadow - Maverick",
+    "itemCode": "D2050049",
+    "listedPrice": 9.0,
+    "staffPrice": 9.0,
+    "specialPrice": 9.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Cosmetics, Skincare & Wellness"
+  },
+  {
+    "itemNo": 124,
+    "category": "Clearance Sale",
+    "name": "Pupa Vamp! Lipstick Kit",
+    "itemCode": "D2050050",
+    "listedPrice": 36.0,
+    "staffPrice": 36.0,
+    "specialPrice": 36.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Cosmetics, Skincare & Wellness"
+  },
+  {
+    "itemNo": 125,
+    "category": "Clearance Sale",
+    "name": "Pupa Vamp! Pallete 4 Eye Shadow (natural Matt)",
+    "itemCode": "D2050051",
+    "listedPrice": 14.0,
+    "staffPrice": 14.0,
+    "specialPrice": 14.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Cosmetics, Skincare & Wellness"
+  },
+  {
+    "itemNo": 126,
+    "category": "Clearance Sale",
+    "name": "Revlon Super Lustrous Lipstick 4-Piece Set",
+    "itemCode": "D2050058",
+    "listedPrice": 19.0,
+    "staffPrice": 19.0,
+    "specialPrice": 19.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Cosmetics, Skincare & Wellness"
+  },
+  {
+    "itemNo": 127,
+    "category": "Clearance Sale",
+    "name": "Frella King Coconut Oil",
+    "itemCode": "D2045047",
+    "listedPrice": 13.0,
+    "staffPrice": 13.0,
+    "specialPrice": 13.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Cosmetics, Skincare & Wellness"
+  },
+  {
+    "itemNo": 128,
+    "category": "Clearance Sale",
+    "name": "Colorstay Limitless Matte Liquid Lipstick Poster Child",
+    "itemCode": "D2050048",
+    "listedPrice": 7.0,
+    "staffPrice": 7.0,
+    "specialPrice": 7.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Cosmetics, Skincare & Wellness"
+  },
+  {
+    "itemNo": 129,
+    "category": "Clearance Sale",
+    "name": "Frella Body Lotion With King Coconut Oil & Aloe",
+    "itemCode": "D2045051",
+    "listedPrice": 9.0,
+    "staffPrice": 9.0,
+    "specialPrice": 9.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Cosmetics, Skincare & Wellness"
+  },
+  {
+    "itemNo": 130,
+    "category": "Clearance Sale",
+    "name": "Marc Jacobs Perfect - EDT - 50ml",
+    "itemCode": "D2015087",
+    "listedPrice": 49.0,
+    "staffPrice": 49.0,
+    "specialPrice": 49.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Fragrance"
+  },
+  {
+    "itemNo": 131,
+    "category": "Clearance Sale",
+    "name": "Beverly Hills Polo Club Prestige Pour Homme Trop EDP 100ml",
+    "itemCode": "D2015088",
+    "listedPrice": 35.0,
+    "staffPrice": 35.0,
+    "specialPrice": 35.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Fragrance"
+  },
+  {
+    "itemNo": 132,
+    "category": "Clearance Sale",
+    "name": "Beverly Hills Polo Club Prestige Pour Femme EDP 100ml",
+    "itemCode": "D2015089",
+    "listedPrice": 30.0,
+    "staffPrice": 30.0,
+    "specialPrice": 30.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Fragrance"
+  },
+  {
+    "itemNo": 133,
+    "category": "Clearance Sale",
+    "name": "Beverly Hills Polo Club Prestige Gift Set - Trop 100ml + Belt",
+    "itemCode": "D2015090",
+    "listedPrice": 50.0,
+    "staffPrice": 50.0,
+    "specialPrice": 50.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Fragrance"
+  },
+  {
+    "itemNo": 134,
+    "category": "Clearance Sale",
+    "name": "Coach Wild Rose EDP 90 Ml",
+    "itemCode": "D2015093",
+    "listedPrice": 50.0,
+    "staffPrice": 50.0,
+    "specialPrice": 50.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Fragrance"
+  },
+  {
+    "itemNo": 135,
+    "category": "Clearance Sale",
+    "name": "Coach Open Road EDT Natural Spray 100ml",
+    "itemCode": "D2015094",
+    "listedPrice": 50.0,
+    "staffPrice": 50.0,
+    "specialPrice": 50.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Fragrance"
+  },
+  {
+    "itemNo": 136,
+    "category": "Clearance Sale",
+    "name": "Jimmy Choo I Want Choo EDP 100ml",
+    "itemCode": "D2015095",
+    "listedPrice": 59.0,
+    "staffPrice": 59.0,
+    "specialPrice": 59.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Fragrance"
+  },
+  {
+    "itemNo": 137,
+    "category": "Clearance Sale",
+    "name": "Jimmy Choo Man Aqua EDT 100ml",
+    "itemCode": "D2015096",
+    "listedPrice": 45.0,
+    "staffPrice": 45.0,
+    "specialPrice": 45.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Fragrance"
+  },
+  {
+    "itemNo": 138,
+    "category": "Clearance Sale",
+    "name": "Elizabeth Arden White Tea Eau Fraiche EDT 100ml",
+    "itemCode": "D2015100",
+    "listedPrice": 35.0,
+    "staffPrice": 35.0,
+    "specialPrice": 35.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Fragrance"
+  },
+  {
+    "itemNo": 139,
+    "category": "Clearance Sale",
+    "name": "Elizabeth Taylor White Diamonds En Rouge EDT 100",
+    "itemCode": "D2015102",
+    "listedPrice": 34.0,
+    "staffPrice": 34.0,
+    "specialPrice": 34.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Fragrance"
+  },
+  {
+    "itemNo": 140,
+    "category": "Clearance Sale",
+    "name": "Elizabeth Arden Untold Eau De Parfume 100ml",
+    "itemCode": "D2015107",
+    "listedPrice": 29.0,
+    "staffPrice": 29.0,
+    "specialPrice": 29.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Fragrance"
+  },
+  {
+    "itemNo": 141,
+    "category": "Clearance Sale",
+    "name": "Elizabeth Arden Always Red Eau De Toilette 100ml",
+    "itemCode": "D2015108",
+    "listedPrice": 29.0,
+    "staffPrice": 29.0,
+    "specialPrice": 29.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Fragrance"
+  },
+  {
+    "itemNo": 142,
+    "category": "Clearance Sale",
+    "name": "Lacoste L1212 Blanc EDT 100ml",
+    "itemCode": "D2015110",
+    "listedPrice": 55.0,
+    "staffPrice": 55.0,
+    "specialPrice": 55.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Fragrance"
+  },
+  {
+    "itemNo": 143,
+    "category": "Clearance Sale",
+    "name": "Rachel Zoe Empowered LDS EDP 30ml",
+    "itemCode": "D2015099",
+    "listedPrice": 23.0,
+    "staffPrice": 23.0,
+    "specialPrice": 23.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Fragrance"
+  },
+  {
+    "itemNo": 144,
+    "category": "Clearance Sale",
+    "name": "TOSCOW “Koru” Crystal Pendant",
+    "itemCode": "D2000111",
+    "listedPrice": 22.0,
+    "staffPrice": 22.0,
+    "specialPrice": 22.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Jewellery"
+  },
+  {
+    "itemNo": 145,
+    "category": "Clearance Sale",
+    "name": "Misaki Monaco Misaki Monaco Samantha Set",
+    "itemCode": "D2000119",
+    "listedPrice": 69.0,
+    "staffPrice": 69.0,
+    "specialPrice": 69.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Jewellery"
+  },
+  {
+    "itemNo": 146,
+    "category": "Clearance Sale",
+    "name": "Buckley Gold Hatton Pendant, Earring & Bangle Set",
+    "itemCode": "D2000126",
+    "listedPrice": 32.0,
+    "staffPrice": 32.0,
+    "specialPrice": 32.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Jewellery"
+  },
+  {
+    "itemNo": 147,
+    "category": "Clearance Sale",
+    "name": "Belle & Beau Kaleidoscope Bracelet Set (Tri Colour)",
+    "itemCode": "D2000153",
+    "listedPrice": 29.0,
+    "staffPrice": 29.0,
+    "specialPrice": 29.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Jewellery"
+  },
+  {
+    "itemNo": 148,
+    "category": "Clearance Sale",
+    "name": "Fierro Fiorella Rose Gold Plated Jewelry Set",
+    "itemCode": "D2000154",
+    "listedPrice": 39.0,
+    "staffPrice": 39.0,
+    "specialPrice": 39.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Jewellery"
+  },
+  {
+    "itemNo": 149,
+    "category": "Clearance Sale",
+    "name": "Belle & Beau Rose Gold Rainbow Set",
+    "itemCode": "D2000156",
+    "listedPrice": 29.0,
+    "staffPrice": 29.0,
+    "specialPrice": 29.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Jewellery"
+  },
+  {
+    "itemNo": 150,
+    "category": "Clearance Sale",
+    "name": "Swarovski Mesmera: Pink/White Bracelet",
+    "itemCode": "D2000158",
+    "listedPrice": 60.0,
+    "staffPrice": 60.0,
+    "specialPrice": 60.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Jewellery"
+  },
+  {
+    "itemNo": 151,
+    "category": "Clearance Sale",
+    "name": "Swarovski Sublima Drop Earrings",
+    "itemCode": "D2000159",
+    "listedPrice": 60.0,
+    "staffPrice": 60.0,
+    "specialPrice": 60.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Jewellery"
+  },
+  {
+    "itemNo": 152,
+    "category": "Clearance Sale",
+    "name": "Pica Lela Necklace And Stud Earrings",
+    "itemCode": "D2000165",
+    "listedPrice": 49.0,
+    "staffPrice": 49.0,
+    "specialPrice": 49.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Jewellery"
+  },
+  {
+    "itemNo": 153,
+    "category": "Clearance Sale",
+    "name": "TOSCOW “silhouette” Crystal Pendant",
+    "itemCode": "D2000110",
+    "listedPrice": 25.0,
+    "staffPrice": 25.0,
+    "specialPrice": 25.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Jewellery"
+  },
+  {
+    "itemNo": 154,
+    "category": "Clearance Sale",
+    "name": "Fierro Sparkle Me Rose Gold 4 Pairs Earrings",
+    "itemCode": "D2000164",
+    "listedPrice": 25.0,
+    "staffPrice": 25.0,
+    "specialPrice": 25.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Jewellery"
+  },
+  {
+    "itemNo": 155,
+    "category": "Clearance Sale",
+    "name": "Barcardi Carta Blanca Rum 40%- 1l",
+    "itemCode": "D2005023",
+    "listedPrice": 18.0,
+    "staffPrice": 18.0,
+    "specialPrice": 18.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Liquor"
+  },
+  {
+    "itemNo": 156,
+    "category": "Clearance Sale",
+    "name": "Belvedere Pure Vodka 40%- 1l",
+    "itemCode": "D2005029",
+    "listedPrice": 38.0,
+    "staffPrice": 38.0,
+    "specialPrice": 38.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Liquor"
+  },
+  {
+    "itemNo": 157,
+    "category": "Clearance Sale",
+    "name": "Martell VS Cognac - 1l",
+    "itemCode": "D2005043",
+    "listedPrice": 39.0,
+    "staffPrice": 39.0,
+    "specialPrice": 39.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Liquor"
+  },
+  {
+    "itemNo": 158,
+    "category": "Clearance Sale",
+    "name": "Glen Grant 10Y Whisky 1l",
+    "itemCode": "D2005046",
+    "listedPrice": 41.0,
+    "staffPrice": 41.0,
+    "specialPrice": 41.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Liquor"
+  },
+  {
+    "itemNo": 159,
+    "category": "Clearance Sale",
+    "name": "Casco Viejo Silver Tequila 750ml",
+    "itemCode": "D2005050",
+    "listedPrice": 12.0,
+    "staffPrice": 12.0,
+    "specialPrice": 12.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Liquor"
+  },
+  {
+    "itemNo": 160,
+    "category": "Clearance Sale",
+    "name": "Skyy Vodka Twin Pack 2X1L 40%",
+    "itemCode": "D2005052",
+    "listedPrice": 25.0,
+    "staffPrice": 25.0,
+    "specialPrice": 25.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Liquor"
+  },
+  {
+    "itemNo": 161,
+    "category": "Clearance Sale",
+    "name": "Colombo No: 09 London Dry Gin 700ml",
+    "itemCode": "D2005053",
+    "listedPrice": 21.0,
+    "staffPrice": 21.0,
+    "specialPrice": 21.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Liquor"
+  },
+  {
+    "itemNo": 162,
+    "category": "Clearance Sale",
+    "name": "Gordon's Premium Pink Gin 700ml",
+    "itemCode": "D2005055",
+    "listedPrice": 11.0,
+    "staffPrice": 11.0,
+    "specialPrice": 11.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Liquor"
+  },
+  {
+    "itemNo": 163,
+    "category": "Clearance Sale",
+    "name": "Kweichow Moutai Small Batch Blend 37.5cl",
+    "itemCode": "D2005032",
+    "listedPrice": 90.0,
+    "staffPrice": 90.0,
+    "specialPrice": 90.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Liquor"
+  },
+  {
+    "itemNo": 164,
+    "category": "Clearance Sale",
+    "name": "Chivas 15 Y.O Whisky 1l",
+    "itemCode": "D2005042",
+    "listedPrice": 56.0,
+    "staffPrice": 56.0,
+    "specialPrice": 56.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Liquor"
+  },
+  {
+    "itemNo": 165,
+    "category": "Clearance Sale",
+    "name": "Beefeater Gin - 1l",
+    "itemCode": "D2005044",
+    "listedPrice": 15.0,
+    "staffPrice": 15.0,
+    "specialPrice": 15.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Liquor"
+  },
+  {
+    "itemNo": 166,
+    "category": "Clearance Sale",
+    "name": "Moon Watch Set With Bangle - Ice Cream",
+    "itemCode": "D2025056",
+    "listedPrice": 16.0,
+    "staffPrice": 16.0,
+    "specialPrice": 16.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Timepieces"
+  },
+  {
+    "itemNo": 167,
+    "category": "Clearance Sale",
+    "name": "Moon Watch Set With Bangle - Baby Blue",
+    "itemCode": "D2025057",
+    "listedPrice": 16.0,
+    "staffPrice": 16.0,
+    "specialPrice": 16.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Timepieces"
+  },
+  {
+    "itemNo": 168,
+    "category": "Clearance Sale",
+    "name": "Aviator Airborne Watch",
+    "itemCode": "D2025072",
+    "listedPrice": 65.0,
+    "staffPrice": 65.0,
+    "specialPrice": 65.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Timepieces"
+  },
+  {
+    "itemNo": 169,
+    "category": "Clearance Sale",
+    "name": "Sekonda Amelia Silver Alloy Bracelet Watch",
+    "itemCode": "D2025062",
+    "listedPrice": 45.0,
+    "staffPrice": 45.0,
+    "specialPrice": 45.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Timepieces"
+  },
+  {
+    "itemNo": 170,
+    "category": "Clearance Sale",
+    "name": "Chocomoon Watch",
+    "itemCode": "D2025066",
+    "listedPrice": 35.0,
+    "staffPrice": 35.0,
+    "specialPrice": 35.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Timepieces"
+  },
+  {
+    "itemNo": 171,
+    "category": "Clearance Sale",
+    "name": "Aviator Crystal Quartz Rose Gold Watch - LDS",
+    "itemCode": "D2025067",
+    "listedPrice": 69.0,
+    "staffPrice": 69.0,
+    "specialPrice": 69.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Timepieces"
+  },
+  {
+    "itemNo": 172,
+    "category": "Clearance Sale",
+    "name": "Sekonda Athleisure Sport Watch With Stainless",
+    "itemCode": "D2025069",
+    "listedPrice": 59.0,
+    "staffPrice": 59.0,
+    "specialPrice": 59.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Timepieces"
+  },
+  {
+    "itemNo": 173,
+    "category": "Clearance Sale",
+    "name": "Aviator Chronograph Silver Eagle Watch - GTS",
+    "itemCode": "D2025070",
+    "listedPrice": 120.0,
+    "staffPrice": 120.0,
+    "specialPrice": 120.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Timepieces"
+  },
+  {
+    "itemNo": 174,
+    "category": "Clearance Sale",
+    "name": "Timberland Blue Dial Leather Strap Watch -gts",
+    "itemCode": "D2025071",
+    "listedPrice": 94.0,
+    "staffPrice": 94.0,
+    "specialPrice": 94.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Timepieces"
+  },
+  {
+    "itemNo": 175,
+    "category": "Clearance Sale",
+    "name": "Sekonda Active Plus Men's Smart Watch - GTS",
+    "itemCode": "D2025074",
+    "listedPrice": 60.0,
+    "staffPrice": 60.0,
+    "specialPrice": 60.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Timepieces"
+  },
+  {
+    "itemNo": 176,
+    "category": "Clearance Sale",
+    "name": "Sekonda Track Smart Watch - LDS",
+    "itemCode": "D2025075",
+    "listedPrice": 29.0,
+    "staffPrice": 29.0,
+    "specialPrice": 29.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Timepieces"
+  },
+  {
+    "itemNo": 177,
+    "category": "Clearance Sale",
+    "name": "Marlboro Double Ice KS 200's",
+    "itemCode": "D2010033",
+    "listedPrice": 20.0,
+    "staffPrice": 20.0,
+    "specialPrice": 20.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Tobacco"
+  },
+  {
+    "itemNo": 178,
+    "category": "Clearance Sale",
+    "name": "Police Earbudds",
+    "itemCode": "D2055028",
+    "listedPrice": 25.0,
+    "staffPrice": 25.0,
+    "specialPrice": 25.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Travel Essentials"
+  },
+  {
+    "itemNo": 179,
+    "category": "Clearance Sale",
+    "name": "Aviator F Series \"pilot\" Sunglasses",
+    "itemCode": "D2055030",
+    "listedPrice": 40.0,
+    "staffPrice": 40.0,
+    "specialPrice": 40.0,
+    "clearance": true,
+    "description": "Year-End Clearance Sale · Travel Essentials"
   }
 ]</script>
 <script id="dutyFreeData" type="application/json">[{"name":"Abu Dhabi","cigs":"400","cigars":"AED 2,000","tobacco":"AED 2,000","wine":"4 ltr","spirits":"4 ltr","perfume":"AED 3,000","note":null},{"name":"Argentina","cigs":"400","cigars":"50","tobacco":"\u2014","wine":"2 ltr","spirits":"or 2 ltr","perfume":"Gifts valued up to $300","note":"For tourists/visitors and returning residents on contracts under 1 year, arriving from any country other than Bolivia, Brazil, Chile, Paraguay or Uruguay."},{"name":"Australia","cigs":"50","cigars":"or 50","tobacco":"50g","wine":"2.25 ltr (wine & spirits combined)","spirits":"2.25 ltr (wine & spirits combined)","perfume":"$900 value","note":null},{"name":"Austria","cigs":"200","cigars":"or 50","tobacco":"or 250g","wine":"2 ltr","spirits":"1 ltr","perfume":"60ml perfume & 0.25 ltr Eau de Toilette","note":null},{"name":"Bahrain","cigs":"400","cigars":"50","tobacco":"250g","wine":"6 beers & 1 ltr spirits (combined)","spirits":"6 beers & 1 ltr spirits (combined)","perfume":"250ml","note":"Wine/spirits allowance applies to non-Muslim travelers only."},{"name":"Bangalore","cigs":"100","cigars":"or 20","tobacco":"or 125g","wine":"2 ltr","spirits":"or 2 ltr","perfume":"INR 50,000 (residents) / INR 15,000 (non-residents)","note":null},{"name":"Bangladesh \u2014 nationals","cigs":"200","cigars":"or 50","tobacco":"or 250g","wine":"Not permitted (alcohol prohibited)","spirits":"Not permitted (alcohol prohibited)","perfume":"250ml","note":"Applies to Bangladeshi nationals."},{"name":"Bangladesh \u2014 non-Muslim visitors","cigs":"200","cigars":"or 50","tobacco":"or 250g","wine":"2 bottles","spirits":"or 2 bottles","perfume":"250ml","note":"Wine/spirits allowance applies to non-Muslim travelers only."},{"name":"Belgium","cigs":"200","cigars":"or 50","tobacco":"or 250g","wine":"2 ltr","spirits":"1 ltr","perfume":"250ml Eau de Toilette","note":null},{"name":"Brazil","cigs":"200","cigars":"or 25","tobacco":"250g","wine":"2 ltr","spirits":"or 2 ltr","perfume":"Reasonable quantity","note":null},{"name":"Canada","cigs":"200","cigars":"50","tobacco":"200g","wine":"1.5 ltr","spirits":"or 1.1 ltr","perfume":"Reasonable quantity","note":null},{"name":"Chennai","cigs":"100","cigars":"or 25","tobacco":"or 125g","wine":"2 ltr","spirits":"or 2 ltr","perfume":"2oz perfume & 250ml Eau de Toilette","note":null},{"name":"China","cigs":"400","cigars":"100","tobacco":"500g","wine":"1.5 ltr","spirits":"or 1.5 ltr","perfume":"Taxed according to value","note":null},{"name":"Cochin","cigs":"100","cigars":"25","tobacco":"125g","wine":"2 ltr","spirits":"2 ltr","perfume":"\u2014","note":null},{"name":"Cyprus","cigs":"200","cigars":"or 50","tobacco":"or 250g","wine":"2 ltr","spirits":"1 ltr","perfume":"50g & 250ml Eau de Toilette","note":null},{"name":"Czech Republic","cigs":"200","cigars":"or 50","tobacco":"or 250g","wine":"2 ltr","spirits":"or 1 ltr","perfume":"Reasonable quantity","note":null},{"name":"Denmark","cigs":"200","cigars":"50","tobacco":"250g","wine":"2 ltr sparkling + 2 ltr still wine","spirits":"1 ltr","perfume":"50g & 250ml Eau de Toilette","note":"Applies to goods purchased outside the EU."},{"name":"Egypt","cigs":"200","cigars":"or 25","tobacco":"or 200g","wine":"1 ltr","spirits":"1 ltr","perfume":"1 ltr Eau de Toilette","note":null},{"name":"Ethiopia","cigs":"200","cigars":"50","tobacco":"250g","wine":"1 ltr","spirits":"or 1 ltr","perfume":"2 bottles or 500ml","note":null},{"name":"France","cigs":"200","cigars":"50","tobacco":"250g","wine":"No fixed limit \u2014 reasonable personal quantity","spirits":"No fixed limit \u2014 reasonable personal quantity","perfume":"EUR 430","note":"Applies to goods purchased outside the EU."},{"name":"Germany","cigs":"200","cigars":"50","tobacco":"250g","wine":"No fixed limit \u2014 reasonable personal quantity","spirits":"No fixed limit \u2014 reasonable personal quantity","perfume":"EUR 430","note":"Applies to goods purchased outside the EU."},{"name":"Ghana","cigs":"400","cigars":"or 100","tobacco":"or 454g","wine":"1.1 ltr","spirits":"1.1 ltr","perfume":"284ml","note":null},{"name":"Greece","cigs":"200","cigars":"50","tobacco":"250g","wine":"2 ltr sparkling + 2 ltr still wine","spirits":"1 ltr","perfume":"50g & 250ml Eau de Toilette","note":"Applies to goods purchased outside the EU."},{"name":"Hong Kong \u2014 visitors","cigs":"19","cigars":"or 25g","tobacco":"or 25g","wine":"1 ltr","spirits":"or 1 ltr","perfume":"60g & 250ml Eau de Toilette","note":null},{"name":"Hong Kong \u2014 residents","cigs":"60","cigars":"or 15","tobacco":"or 75g","wine":"1 ltr","spirits":"or 1 ltr","perfume":"60g & 250ml Eau de Toilette","note":null},{"name":"Hungary","cigs":"200","cigars":"or 50","tobacco":"or 250g","wine":"4 ltr","spirits":"1 ltr of liquor, or 2 ltr sparkling + 16 ltr beer + 4 ltr wine","perfume":"Reasonable quantity","note":null},{"name":"Hyderabad","cigs":"100","cigars":"or 25","tobacco":"125g","wine":"2 ltr","spirits":"or 2 ltr","perfume":"Up to INR 50,000","note":null},{"name":"India","cigs":"100","cigars":"or 25","tobacco":"or 125g","wine":"2 ltr","spirits":"or 2 ltr","perfume":"2oz perfume & 250ml Eau de Toilette","note":null},{"name":"Indonesia","cigs":"200","cigars":"or 25","tobacco":"or 100g","wine":"1 ltr","spirits":"1 ltr","perfume":"Reasonable quantity","note":null},{"name":"Ireland","cigs":"200","cigars":"or 50","tobacco":"or 250g","wine":"4 ltr","spirits":"1 ltr, or 16 ltr beer","perfume":"Other goods up to \u00a3430","note":null},{"name":"Italy","cigs":"200","cigars":"or 50","tobacco":"or 250g","wine":"2 ltr sparkling + 2 ltr still wine","spirits":"1 ltr","perfume":"50g & 250ml Eau de Toilette","note":"Applies to goods purchased outside the EU."},{"name":"Japan","cigs":"200","cigars":"50","tobacco":"250g","wine":"760ml x 3 bottles (combined)","spirits":"760ml x 3 bottles (combined)","perfume":"2oz, or up to 28ml","note":null},{"name":"Jordan","cigs":"200","cigars":"or 25","tobacco":"or 200g","wine":"1 ltr","spirits":"or 1 ltr","perfume":"Reasonable quantity","note":null},{"name":"Kenya","cigs":"200","cigars":"or 50","tobacco":"or 250g","wine":"2 ltr","spirits":"1 ltr","perfume":"1 pint","note":null},{"name":"Kuwait","cigs":"500","cigars":"or 50","tobacco":"900g","wine":"Not permitted (alcohol prohibited)","spirits":"Not permitted (alcohol prohibited)","perfume":"Reasonable quantity","note":null},{"name":"Lebanon","cigs":"800","cigars":"or 50g","tobacco":"or 1,000g","wine":"2 ltr","spirits":"or 4 ltr","perfume":"100g & 1 ltr Eau de Toilette","note":null},{"name":"Malaysia","cigs":"200","cigars":"or 50","tobacco":"or 225g","wine":"1 ltr","spirits":"or 1 ltr","perfume":"MYR 200 value","note":null},{"name":"Maldives","cigs":"200","cigars":"25","tobacco":"250g","wine":"Not permitted (alcohol prohibited)","spirits":"Not permitted (alcohol prohibited)","perfume":"Reasonable quantity","note":null},{"name":"Malta","cigs":"200","cigars":"or 50g","tobacco":"or 250g","wine":"2 ltr","spirits":"1 ltr","perfume":"60g & 250ml Eau de Toilette","note":"Applies to goods purchased outside the EU."},{"name":"Mauritius","cigs":"200","cigars":"250g","tobacco":"50g","wine":"2 ltr","spirits":"1 ltr","perfume":"100g & 250ml Eau de Toilette","note":null},{"name":"Morocco","cigs":"200","cigars":"50","tobacco":"200g","wine":"1 ltr","spirits":"1 ltr","perfume":"150ml / 250ml Eau de Toilette","note":null},{"name":"Mumbai","cigs":"100","cigars":"25","tobacco":"125g","wine":"2 ltr","spirits":"2 ltr","perfume":"250ml","note":null},{"name":"Nepal","cigs":"200","cigars":"25","tobacco":"250g","wine":"Not permitted (alcohol prohibited)","spirits":"1 ltr, or beer up to 12 cans","perfume":"Personal use only","note":null},{"name":"Netherlands","cigs":"200","cigars":"or 50","tobacco":"250g","wine":"4 ltr","spirits":"1 ltr","perfume":"Reasonable quantity","note":null},{"name":"New Zealand","cigs":"50","cigars":"50g","tobacco":"50g","wine":"4.5 ltr","spirits":"1.125 ltr","perfume":"NZD 700","note":null},{"name":"Nigeria","cigs":"200","cigars":"or 50","tobacco":"or 200g","wine":"1 ltr","spirits":"1 ltr","perfume":"284ml","note":null},{"name":"Norway","cigs":"200","cigars":"or 200 leaves","tobacco":"or 250g","wine":"1.5 ltr","spirits":"1 ltr","perfume":"Reasonable quantity","note":null},{"name":"Oman","cigs":"400","cigars":"Reasonable quantity","tobacco":"Reasonable quantity","wine":"2 ltr","spirits":"or 2 ltr","perfume":"100ml","note":"Wine/spirits allowance applies to non-Muslim travelers only."},{"name":"Pakistan","cigs":"200","cigars":"50","tobacco":"500g","wine":"Not permitted (alcohol prohibited)","spirits":"Not permitted (alcohol prohibited)","perfume":"250ml","note":null},{"name":"Philippines","cigs":"400","cigars":"or 50","tobacco":"or 250g","wine":"2 ltr","spirits":"or 2 ltr","perfume":"Reasonable quantity","note":null},{"name":"Poland","cigs":"200","cigars":"or 50","tobacco":"or 250g","wine":"4 ltr","spirits":"1 ltr","perfume":"Other goods up to \u00a3430","note":null},{"name":"Portugal","cigs":"200","cigars":"or 50","tobacco":"or 250g","wine":"4 ltr","spirits":"1 ltr","perfume":"Other goods up to \u00a3430","note":null},{"name":"Qatar","cigs":"400","cigars":"Reasonable quantity","tobacco":"Reasonable quantity","wine":"Not permitted (alcohol prohibited)","spirits":"Not permitted (alcohol prohibited)","perfume":"QAR 3,000","note":null},{"name":"Russia","cigs":"200","cigars":"or 50","tobacco":"250g","wine":"2 ltr","spirits":"2 ltr","perfume":"Reasonable quantity","note":null},{"name":"Saudi Arabia","cigs":"600","cigars":"or 100","tobacco":"or 500g","wine":"Not permitted (alcohol prohibited)","spirits":"Not permitted (alcohol prohibited)","perfume":"Reasonable quantity","note":null},{"name":"Seychelles","cigs":"200","cigars":"or 50","tobacco":"250g","wine":"2 ltr","spirits":"2 ltr","perfume":"200ml / SR 5,000","note":null},{"name":"Singapore","cigs":"Not permitted","cigars":"Not permitted","tobacco":"Not permitted","wine":"1 ltr","spirits":"1 ltr","perfume":"Reasonable quantity","note":null},{"name":"South Africa","cigs":"200","cigars":"20","tobacco":"250g","wine":"2 ltr","spirits":"1 ltr","perfume":"50ml & 250ml Eau de Toilette","note":null},{"name":"South Korea","cigs":"200","cigars":"50","tobacco":"Liquid type 20ml","wine":"Combined total up to 2 ltr, USD 400 or lower","spirits":"Combined total up to 2 ltr, USD 400 or lower","perfume":"60ml","note":null},{"name":"Spain","cigs":"200","cigars":"or 50","tobacco":"or 250g","wine":"4 ltr","spirits":"1 ltr","perfume":"$300 value","note":null},{"name":"Sri Lanka","cigs":"Not permitted","cigars":"Not permitted","tobacco":"Not permitted","wine":"2 bottles","spirits":"2.5 ltr","perfume":"250ml Eau de Toilette","note":null},{"name":"Sweden","cigs":"200","cigars":"or 50","tobacco":"or 250g","wine":"4 ltr","spirits":"1 ltr","perfume":"Other goods up to Kr 4,300","note":null},{"name":"Switzerland","cigs":"250","cigars":"or 50","tobacco":"or 250g","wine":"2 ltr","spirits":"1 ltr","perfume":"SFr 300","note":"Applies to goods purchased outside the EU."},{"name":"Taiwan","cigs":"200","cigars":"or 25","tobacco":"or 454g","wine":"1 bottle","spirits":"\u2014","perfume":"NT$20,000","note":null},{"name":"Tanzania","cigs":"250g","cigars":"or 50","tobacco":"or 250g","wine":"2 bottles","spirits":"1 ltr","perfume":"500ml","note":null},{"name":"Thailand","cigs":"200","cigars":"or 50","tobacco":"or 250g","wine":"1 ltr","spirits":"1 ltr","perfume":"Reasonable quantity","note":null},{"name":"Trichy","cigs":"200","cigars":"50","tobacco":"250g","wine":"2 ltr","spirits":"\u2014","perfume":"\u2014","note":null},{"name":"Tunisia","cigs":"200","cigars":"50","tobacco":"500g","wine":"2 ltr","spirits":"or 1 ltr","perfume":"250ml","note":null},{"name":"Turkey","cigs":"400","cigars":"or 50","tobacco":"250g","wine":"2 ltr","spirits":"1 ltr","perfume":"600ml Eau de Toilette","note":null},{"name":"UAE","cigs":"400","cigars":"50","tobacco":"500g","wine":"4 ltr","spirits":"4 ltr, or 48 cans of beer","perfume":"Other goods up to AED 3,000","note":null},{"name":"UK","cigs":"200","cigars":"50","tobacco":"250g","wine":"18 ltr","spirits":"4 ltr","perfume":"Up to \u00a3390 value","note":null},{"name":"USA","cigs":"200","cigars":"or 100","tobacco":"or 2kg","wine":"1 ltr","spirits":"1 ltr","perfume":"$400 value","note":null},{"name":"Vietnam","cigs":"400","cigars":"or 100","tobacco":"or 500g","wine":"2 ltr","spirits":"or 1.5 ltr","perfume":"Reasonable quantity","note":null}]
@@ -2261,8 +3000,9 @@ const ITEMS = JSON.parse(document.getElementById('itemsData').textContent);
 const DUTY_FREE_COUNTRIES = JSON.parse(document.getElementById('dutyFreeData').textContent);
 const CONVERSION_RATES = JSON.parse(document.getElementById('conversionRatesData').textContent);
 
+const CLR_CAT = "Clearance Sale";
 const CATEGORY_ORDER = [
-  "Timepieces","Jewellery","Scents For Him & Her","Cosmetics, Skincare & Wellness",
+  "Clearance Sale","Timepieces","Jewellery","Scents For Him & Her","Cosmetics, Skincare & Wellness",
   "Travel Essentials","A Touch of Ceylon","Liquor & Tobacco"
 ];
 
@@ -2270,9 +3010,79 @@ const CATEGORY_ORDER = [
    keep using the original names above so item filtering is unaffected. */
 const CATEGORY_LABELS = {
   "Timepieces": "Timepieces & Fashion Accessories",
-  "Scents For Him & Her": "Fragrance"
+  "Scents For Him & Her": "Fragrance",
+  "Clearance Sale": "Year-End Clearance Sale"
 };
 function catLabel(cat){ return CATEGORY_LABELS[cat] || cat; }
+
+
+/* ---------- Year-End Clearance Sale (special category with an end date) ---------- */
+function _clrGet(k){ try{ return localStorage.getItem(k); } catch(e){ return null; } }
+function _clrSet(k,v){ try{ localStorage.setItem(k,v); } catch(e){} }
+function _pad2(n){ return String(n).padStart(2,'0'); }
+function todayLocalStr(){ const d = new Date(); return d.getFullYear() + '-' + _pad2(d.getMonth()+1) + '-' + _pad2(d.getDate()); }
+function clearanceEndDate(){ return _clrGet('clearance_end') || ''; }
+function clearanceEnded(){ return _clrGet('clearance_status') === 'ended'; }
+function clearanceSetupDone(){ return _clrGet('clearance_setup_done') === '1'; }
+function clearanceExpired(){ const e = clearanceEndDate(); return !clearanceEnded() && !!e && todayLocalStr() > e; }
+function fmtLongDate(s){
+  if(!s) return '';
+  const p = s.split('-'); if(p.length !== 3) return s;
+  const mo = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  return parseInt(p[2],10) + ' ' + mo[parseInt(p[1],10)-1] + ' ' + p[0];
+}
+function clearanceStockLeft(){ return ITEMS.some(it => it.category === CLR_CAT && getStock(it.itemCode) > 0); }
+/* Items the passenger-facing catalog may show / sell: clearance items disappear once the sale has ended. */
+function catalogItems(){ return clearanceEnded() ? ITEMS.filter(it => it.category !== CLR_CAT) : ITEMS; }
+function clearanceBannerHtml(){
+  const e = clearanceEndDate();
+  return `<div class="clr-banner"><div><b>Year-End Clearance Sale</b><span>${e ? 'Ends ' + escapeHtml(fmtLongDate(e)) : 'Until stocks last — no end date set'}</span></div><button type="button" id="clrChangeBtn">Change</button></div>`;
+}
+function showClearancePrompt(mode){
+  if(document.getElementById('clrOverlay')) return;
+  const e = clearanceEndDate(), t = todayLocalStr();
+  const ov = document.createElement('div');
+  ov.className = 'confirm-overlay open'; ov.id = 'clrOverlay'; ov.style.zIndex = 90;
+  let title, msg, btns;
+  if(mode === 'expired'){
+    title = 'Clearance Sale has ended';
+    msg = `The Year-End Clearance Sale ended on <b>${escapeHtml(fmtLongDate(e))}</b>. Do you want to continue the sale? If yes, choose the new end date.`;
+    btns = '<button type="button" class="confirm-btn cancel" id="clrEnd">End sale</button><button type="button" class="confirm-btn ok" id="clrCont">Continue</button>';
+  } else if(mode === 'change'){
+    title = 'Clearance Sale end date';
+    msg = 'Set or change the date the sale ends. The last selling day is the date you choose.';
+    btns = '<button type="button" class="confirm-btn cancel" id="clrCancel">Cancel</button><button type="button" class="confirm-btn ok" id="clrCont">Save</button>';
+  } else {
+    title = 'Clearance Sale end date';
+    msg = 'Enter the last day of the Year-End Clearance Sale. You will be asked whether to continue when that date has passed.';
+    btns = '<button type="button" class="confirm-btn cancel" id="clrNone">No end date</button><button type="button" class="confirm-btn ok" id="clrCont">Save</button>';
+  }
+  ov.innerHTML = `<div class="confirm-box"><div style="font-weight:700;text-align:center;margin-bottom:8px">${title}</div><div class="confirm-msg" style="margin-bottom:12px">${msg}</div>
+    <input type="date" id="clrDate" class="flight-input" min="${t}" value="${mode === 'expired' ? '' : escapeAttr(e)}" style="width:100%;box-sizing:border-box;margin-bottom:6px">
+    <div id="clrErr" style="color:#b3261e;font-size:.8rem;min-height:1.1em;margin-bottom:8px;text-align:center"></div>
+    <div class="confirm-actions">${btns}</div>
+    ${mode === 'change' ? '<button type="button" class="confirm-btn cancel" id="clrEndNow" style="width:100%;margin-top:10px">End sale now</button>' : ''}</div>`;
+  document.body.appendChild(ov);
+  const close = () => { ov.remove(); render(); };
+  const $ = id => ov.querySelector('#' + id);
+  $('clrCont').addEventListener('click', () => {
+    const v = $('clrDate').value;
+    if(!v || v < t){ $('clrErr').textContent = 'Choose an end date from today onwards.'; return; }
+    _clrSet('clearance_end', v); _clrSet('clearance_status', 'active'); _clrSet('clearance_setup_done','1');
+    showToast('Clearance Sale runs until ' + fmtLongDate(v)); close();
+  });
+  const endSale = () => { _clrSet('clearance_status','ended'); _clrSet('clearance_setup_done','1'); if(state.category === CLR_CAT){ state.view='home'; state.category=null; } showToast('Clearance Sale ended'); close(); };
+  if($('clrEnd')) $('clrEnd').addEventListener('click', endSale);
+  if($('clrEndNow')) $('clrEndNow').addEventListener('click', endSale);
+  if($('clrNone')) $('clrNone').addEventListener('click', () => { _clrSet('clearance_end',''); _clrSet('clearance_status','active'); _clrSet('clearance_setup_done','1'); close(); });
+  if($('clrCancel')) $('clrCancel').addEventListener('click', () => ov.remove());
+}
+function checkClearanceSale(){
+  if(document.getElementById('clrOverlay')) return;
+  if(clearanceEnded()) return;
+  if(clearanceExpired()) showClearancePrompt('expired');
+  else if(!clearanceSetupDone()) showClearancePrompt('setup');
+}
 
 /* Items that carry an additional USD 10 discount for passengers who pay in
    cash at checkout (on top of whatever price tier — Listed or Special —
@@ -2322,6 +3132,7 @@ function getCrewPrice(it){
 
 /* ---------- Category placeholder icons (line style, shown until a thumbnail is added) ---------- */
 const CATEGORY_ICONS = {
+  "Clearance Sale": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 12.2V4h8.2l9.3 9.3a1.5 1.5 0 0 1 0 2.1l-5.1 5.1a1.5 1.5 0 0 1-2.1 0L3 12.2z"/><circle cx="7.6" cy="8.6" r="1.4"/></svg>',
   "Timepieces": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>',
   "Jewellery": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 8l6-4.5L18 8l-6 12.5L6 8z"/><path d="M6 8h12M9.5 8l2.5 12.5M14.5 8L12 20.5"/></svg>',
   "Scents For Him & Her": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M10 3h4M11 3v3.2c0 .5-.2.9-.6 1.2L9 8.6c-.6.5-1 1.3-1 2.1V19a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-8.3c0-.8-.4-1.6-1-2.1l-1.4-1.2A1.7 1.7 0 0 1 13 6.2V3"/><path d="M8.2 13h7.6"/></svg>',
@@ -2610,7 +3421,7 @@ function removePreOrder(id){
   savePreOrders(list);
 }
 function stockedCategoryList(){
-  return CATEGORY_ORDER.filter(cat => ITEMS.some(it => it.category === cat));
+  return CATEGORY_ORDER.filter(cat => ITEMS.some(it => it.category === cat) && (cat !== CLR_CAT || !clearanceEnded() || clearanceStockLeft()));
 }
 const PREORDERS_KEY = 'Pre-orders';
 function requiredConfirmationKeys(){
@@ -2966,7 +3777,7 @@ function finalizeSale(){
 
 function catCounts(){
   const map = {};
-  ITEMS.forEach(it => { map[it.category] = (map[it.category]||0) + 1; });
+  catalogItems().forEach(it => { map[it.category] = (map[it.category]||0) + 1; });
   return map;
 }
 
@@ -3243,7 +4054,7 @@ function renderHomeShop(main){
       <span class="go">Open</span>
     </button>`;
   html += utilSectionHtml();
-  const items = ITEMS.filter(it => !state.homeCat || it.category === state.homeCat).sort((a,b)=>a.itemNo-b.itemNo);
+  const items = catalogItems().filter(it => !state.homeCat || it.category === state.homeCat).sort((a,b)=>a.itemNo-b.itemNo);
   html += `<div class="shop-head"><b>${state.homeCat ? escapeHtml(catLabel(state.homeCat)) : 'All items'}</b><span>${items.length} product${items.length===1?'':'s'}</span></div>`;
   html += `<div class="shop-grid">${shopCardsHtml(items)}</div>`;
   main.innerHTML = html;
@@ -3325,6 +4136,7 @@ function renderCategory(main, cat){
   const items = onlyAvail ? all.filter(it => getStock(it.itemCode) > 0) : all;
   let html = `
     <div class="list-title list-title-center">${catLabel(cat)}</div>
+    ${cat === CLR_CAT ? clearanceBannerHtml() : ''}
     <div class="avail-filter" role="group" aria-label="Stock filter">
       <button type="button" class="avail-btn${onlyAvail?'':' active'}" data-avail="all">Show All</button>
       <button type="button" class="avail-btn${onlyAvail?' active':''}" data-avail="only">Show only available</button>
@@ -3344,13 +4156,15 @@ function renderCategory(main, cat){
   }));
   attachRowHandlers(main, items);
   wireFloatingHomeBar();
+  const clrBtn = document.getElementById('clrChangeBtn');
+  if(clrBtn) clrBtn.addEventListener('click', () => showClearancePrompt('change'));
 }
 
 function updateStockGateState(main){
   const ready = flightDetailsComplete();
   const note = document.getElementById('stockGateNote');
   if(note) note.style.display = ready ? 'none' : 'flex';
-  main.querySelectorAll('.stock-input').forEach(inp => { inp.disabled = !ready; });
+  main.querySelectorAll('.stock-input, .stock-step').forEach(inp => { inp.disabled = !ready; });
 }
 
 /* ---------- Crew list editor + screenshot OCR (Edit Flight page) ---------- */
@@ -3818,8 +4632,12 @@ function renderStockCategoryDetail(main, cat){
         <div class="item-name">${escapeHtml(it.name)}</div>
         <div class="item-code mono">${escapeHtml(it.itemCode)}</div>
       </div>
-      <input type="number" class="stock-input" inputmode="numeric" min="0" placeholder="0"
-        value="${stock}" data-code="${escapeAttr(it.itemCode)}">
+      <div class="stock-stepper">
+        <button type="button" class="stock-step" data-step="-1" aria-label="Decrease">−</button>
+        <input type="number" class="stock-input" inputmode="numeric" min="0" placeholder="0"
+          value="${stock}" data-code="${escapeAttr(it.itemCode)}">
+        <button type="button" class="stock-step" data-step="1" aria-label="Increase">+</button>
+      </div>
     </div>`;
   }).join('');
 
@@ -3869,6 +4687,13 @@ function renderStockCategoryDetail(main, cat){
       }
     });
   });
+
+  main.querySelectorAll('.stock-step').forEach(btn => btn.addEventListener('click', () => {
+    const inp = btn.parentElement.querySelector('.stock-input');
+    const cur = Math.max(0, parseInt(inp.value, 10) || 0);
+    inp.value = Math.max(0, cur + parseInt(btn.dataset.step, 10));
+    inp.dispatchEvent(new Event('input', { bubbles:true }));
+  }));
 
   document.getElementById('confirmCategoryBtn').addEventListener('click', () => {
     if(!isCategoryConfirmed(cat)){
@@ -5108,7 +5933,7 @@ function openAllowanceSheet(c){
 
 function renderSearch(main){
   const q = state.query.trim().toLowerCase();
-  const items = ITEMS.filter(it =>
+  const items = catalogItems().filter(it =>
     it.name.toLowerCase().includes(q) ||
     it.category.toLowerCase().includes(q) ||
     it.itemCode.toLowerCase().includes(q) ||
@@ -5151,7 +5976,7 @@ function renderRows(items, showCategory){
       </div>
       <div class="item-price">
         <div class="amt">${fmt(it.listedPrice)}</div>
-        <div class="tag">Listed</div>
+        <div class="tag">${it.clearance ? 'Clearance' : 'Listed'}</div>
       </div>
     </div>
   `;
@@ -5206,7 +6031,7 @@ function openSheet(it){
     : GENERIC_PHOTO_ICON;
   const crewPrice = getCrewPrice(it);
 
-  let priceLines = `
+  let priceLines = it.clearance ? '' : `
     <div class="price-line">
       <div class="lbl">Listed price</div>
       <div class="val-col">
@@ -5217,7 +6042,7 @@ function openSheet(it){
   if(it.specialPrice !== undefined){
     priceLines += `
       <div class="price-line special">
-        <div class="lbl">Onboard passenger special</div>
+        <div class="lbl">${it.clearance ? 'Clearance price' : 'Onboard passenger special'}</div>
         <div class="val-col">
           <div class="val" data-usd="${it.specialPrice}">${fmt(it.specialPrice)}</div>
           <div class="val-converted" data-usd="${it.specialPrice}"></div>
@@ -5261,7 +6086,7 @@ function openSheet(it){
     priceChoiceHtml += `
       <label class="price-opt${lockPassengerOpts ? ' disabled' : (specialSelected ? ' selected' : '')}" data-value="special">
         <input type="radio" name="priceChoice" value="special" ${lockPassengerOpts ? 'disabled' : ''} ${specialSelected ? 'checked' : ''}>
-        <span>Special<b>${fmt(it.specialPrice)}</b></span>
+        <span>${it.clearance ? 'Clearance' : 'Special'}<b>${fmt(it.specialPrice)}</b></span>
       </label>`;
   }
   priceChoiceHtml += `
@@ -5423,6 +6248,9 @@ function escapeAttr(str){ return escapeHtml(str); }
 
 loadCart();
 render();
+checkClearanceSale();
+document.addEventListener('visibilitychange', () => { if(!document.hidden) checkClearanceSale(); });
+setInterval(checkClearanceSale, 60000);
 
 /* On the Home screen, pressing the device/browser back button asks for
    confirmation instead of immediately leaving the app. From any other
